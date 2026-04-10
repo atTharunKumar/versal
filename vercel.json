@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build",
+  "env": {
+    "MONGODB_URI": "@mongodb_uri"
+  },
+  "framework": "nextjs",
+  "nodeVersion": "20.x"
+}
